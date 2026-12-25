@@ -10,7 +10,8 @@ I am @satsila612-maybeyes, a student studying Digital Literacy and AI and buildi
 - Research citation and digital ethics: organising and synthesising , six forms of plagiarism
 
 
-## Tools I used- Zotero: saved and cited sources
+## Tools I used
+- Zotero: saved and cited sources
 - AI research & productivity tools: literature synthesis, outlining, and study workflows (one line per tool)
 - GitHub & Markdown: versioned notes and portfolio documentation
 
