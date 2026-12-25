@@ -15,5 +15,5 @@ I am @satsila612-maybeyes, a student studying Digital Literacy and AI and buildi
 - GitHub & Markdown: versioned notes and portfolio documentation
 
 ## Contact
-[]()
+[Github](https://github.com/satsila612-maybeyes/satsila612-maybeyes)
 
