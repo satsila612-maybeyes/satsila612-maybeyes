@@ -1,16 +1,19 @@
-## Hi there 👋
+# My Digital Literacy & AI Portfolio
+## About me
+I am @satsila612-maybeyes, a student studying Digital Literacy and AI and building practical habits for research, ethics, and productivity.
 
-<!--
-**satsila612-maybeyes/satsila612-maybeyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I learned
+- How to verify AI output by cross-checking claims, citations, and model limits
+- Information literacy essentials: research question, KWHL, boolean operators
+- Prompt engineering with clear context, constraints, role, task and formal
+- How AI works :tokens, training data, four kind of hallucination
+- Research citation and digital ethics: organising and synthesising , six forms of plagiarism
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I used- Zotero: saved and cited sources
+- AI research & productivity tools: literature synthesis, outlining, and study workflows (one line per tool)
+- GitHub & Markdown: versioned notes and portfolio documentation
+
+## Contact
+[]()
+
